@@ -1,0 +1,17 @@
+{
+ "name": "wsl_scribblesup",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mIoU above the most-frequent-class reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.22,
+ "chance": 0.0182,
+ "first10_loss": 1.4173,
+ "last10_loss": 0.71956,
+ "gpu_h": 0.016,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 10:38",
+ "notes": "ScribbleSup (Lin et al. 2016) reduced: scribbles propagated to k-means colour-position regions (32 per frame, standing in for superpixels) + partial cross entropy; 2 rounds (round 2 adds the network's confident (> 0.7) predictions of the frame's scribbled classes); scribble pixels 0.0119 of all; 5027 train / 2981 val frames, 3000 steps (first stage); seed 777"
+}
